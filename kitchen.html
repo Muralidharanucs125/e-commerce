@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mart.css">
+    <script src="mart.js"></script>
+</head>
+<body>
+    <style>
+
+ .add{
+        padding: 5px;
+        color: white;
+        background-color: rgb(51, 0, 255);
+        border-radius: 10px;
+        border-color: transparent;
+        transition: 1s;
+    }
+    .add:hover{
+        background-color: rgb(0, 94, 255);
+    }
+ .add1{
+        padding-left: 120px;
+    }
+    .elc{
+        text-align: center;
+        padding-top: -50px;
+    }
+
+</style>
+
+ <header class="class">
+    <nav>
+        <div class="Choice">
+            <a href="">Home Choice</a>
+        </div>
+        <div class="nav"> 
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" id="viewCartBtn"> Cart (<span>0</span>)</a></li>
+            <li><a href="sign in.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+    <br>
+    <main>
+<div class="elc">
+<h2>Usefull products for kitchen</h2>
+</div>
+
+        <div class="main">
+    <div class="i2">
+        <a href="">
+    <img src="kitchen1.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here the latest model onion slicer is for low cost. in our shop.</p>
+    <p><b>₹200</b>&nbsp;<del>₹250</del> 20% off</p>
+    <p class="paa">₹190 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.0 ★</p>
+    <p class="fl1">(113)</p>
+    <div class="cla1">
+           
+            <button id="butd" onclick="btt()"><img src="her.png" alt="" class="img"></button>
+           
+        </div>
+   </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:23,name:'product 23',price: 200,image:'kitchen1.jpg'})">add to cart</button>
+    </div>
+    </div>
+
+    
+    <div class="i2">
+        <a href="">
+    <img src="kitchen3.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">a beautiful non-stick model knife with a low cost.</p>
+    <p><b>₹410</b>&nbsp;<del>₹500</del> 18% off</p>
+    <p class="paa">₹379 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr1">3.5 ★</p>
+    <p class="fl1">(94)</p>
+    <div class="cla1">
+        <button id="but1" onclick="btt1()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:24,name:'product 24',price: 410,image:'kitchen3.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+
+     <div class="i2">
+        <a href="">
+    <img src="kitchen5.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">a latest model branded glass jar for a low cost with offer.</p>
+    <p><b>₹760</b>&nbsp;<del>₹1,000</del> 24% off</p>
+    <p class="paa">₹730 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.7 ★</p>
+    <p class="fl1">(124)</p>
+    <div class="cla1">
+        <button id="but2" onclick="btt2()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:25,name:'product 25',price: 760,image:'kitchen5.jpg'})">add to cart</button>
+    </div>
+   </div>
+
+
+     <div class="i2">
+        <a href="">
+    <img src="kitchen7.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded juice maker is for low cost.</p>
+    <p><b>₹810</b>&nbsp;<del>₹1000</del> 19% off</p>
+    <p class="paa">₹790 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but3" onclick="btt3()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:26,name:'product 26',price: 810,image:'kitchen7.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+   <a href=""> <img src="kitchen2.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded vegetable cutter is for low cost.</p>
+    <p><b>₹300</b>&nbsp;<del>₹400</del> 25% off</p>
+    <p class="paa">₹280 with 2 special offers</p>
+    
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.9 ★</p>
+    <p class="fl1">(102)</p>
+     <div class="cla1">
+        <button id="but4" onclick="btt4()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+      <div class="add1">
+    <button class="add" onclick="addToCart({id:27,name:'product 27',price: 300,image:'kitchen2.jpg'})">add to cart</button>
+    </div> 
+   </div>
+
+    <div class="i2">
+        <a href="">
+    <img src="kitchen4.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">A new model designed vegetable cutting knife for low cost.</p>
+    <p><b>₹162</b>&nbsp;<del>₹200</del> 19% off</p>
+    <p class="paa">₹150 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but7" onclick="btt7()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:28,name:'product 28',price: 162,image:'kitchen4.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+    <div class="i2">
+        <a href="">
+    <img src="kitchen6.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a branded model plastic box for a low cost.</p>
+    <p><b>₹225</b>&nbsp;<del>₹300</del> 25% off</p>
+    <p class="paa">₹200 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but6" onclick="btt6()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:29,name:'product 29',price: 225,image:'kitchen6.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+        <a href="">
+    <img src="kitchen8.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par"> her a latest model juice maker is for low cost.</p>
+    <p><b>₹900</b>&nbsp;<del>₹1000</del> 10% off</p>
+    <p class="paa">₹860 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.6 ★</p>
+    <p class="fl1">(133)</p>
+     <div class="cla1">
+        <button id="but5" onclick="btt5()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    
+    </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:30,name:'product 30',price: 900,image:'kitchen8.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+</div>
+    </main>
+</body>
+</html>

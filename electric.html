@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mart.css">
+    <script src="mart.js"></script>
+</head>
+
+<style>
+
+ .add{
+        padding: 5px;
+        color: white;
+        background-color: rgb(51, 0, 255);
+        border-radius: 10px;
+        border-color: transparent;
+        transition: 1s;
+    }
+    .add:hover{
+        background-color: rgb(0, 94, 255);
+    }
+ .add1{
+        padding-left: 120px;
+    }
+    .elc{
+        text-align: center;
+        padding-top: -50px;
+    }
+
+</style>
+
+<body>
+   
+      <header class="class">
+    <nav>
+        <div class="Choice">
+            <a href="">Home Choice</a>
+        </div>
+        <div class="nav"> 
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" id="viewCartBtn"> Cart (<span>0</span>)</a></li>
+            <li><a href="sign in.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+    <br>
+    <main>
+<div class="elc">
+<h2>Electric products</h2>
+</div>
+
+        <div class="main">
+    <div class="i2">
+        <a href="">
+    <img src="hp.webp" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here is a low cost branded bluetooth headsets are here.</p>
+    <p><b>₹4,000</b>&nbsp;<del>₹5,000</del> 20% off</p>
+    <p class="paa">₹3,000 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.0 ★</p>
+    <p class="fl1">(113)</p>
+    <div class="cla1">
+           
+            <button id="butd" onclick="btt()"><img src="her.png" alt="" class="img"></button>
+           
+        </div>
+   </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:7,name:'product 7',price: 4000,image:'hp.webp'})">add to cart</button>
+    </div>
+    </div>
+
+    
+    <div class="i2">
+        <a href="">
+    <img src="i pad.webp" alt="" class="i1"></a>
+   <div class="div"> <p class="par">A branded i pad is for low cost. with high quality.</p>
+    <p><b>₹41,000</b>&nbsp;<del>₹50,000</del> 18% off</p>
+    <p class="paa">₹39,999 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr1">3.5 ★</p>
+    <p class="fl1">(94)</p>
+    <div class="cla1">
+        <button id="but1" onclick="btt1()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:8,name:'product 8',price: 41000,image:'i pad.webp'})">add to cart</button>
+    </div>
+   </div>
+    
+
+
+     <div class="i2">
+        <a href="">
+    <img src="pc.webp" alt="" class="i1"></a>
+   <div class="div"> <p class="par">a latest model branded computer for a low cost with offer.</p>
+    <p><b>₹35,000</b>&nbsp;<del>₹38,600</del> 24% off</p>
+    <p class="paa">₹33,999 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.7 ★</p>
+    <p class="fl1">(124)</p>
+    <div class="cla1">
+        <button id="but2" onclick="btt2()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:9,name:'product 9',price: 35000,image:'pc.webp'})">add to cart</button>
+    </div>
+   </div>
+
+
+     <div class="i2">
+        <a href="">
+    <img src="smw.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded smart watch is for low cost</p>
+    <p><b>₹4,860</b>&nbsp;<del>₹6,000</del> 19% off</p>
+    <p class="paa">₹4,000 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but3" onclick="btt3()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:10,name:'product 10',price: 4860,image:'smw.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+   <a href=""> <img src="key.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded keyboard is for low cost.</p>
+    <p><b>₹2,000</b>&nbsp;<del>₹2,499</del> 20% off</p>
+    <p class="paa">₹1,500 with 2 special offers</p>
+    
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.9 ★</p>
+    <p class="fl1">(102)</p>
+     <div class="cla1">
+        <button id="but4" onclick="btt4()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+      <div class="add1">
+    <button class="add" onclick="addToCart({id:11,name:'product 11',price: 2000,image:'key.jpg'})">add to cart</button>
+    </div> 
+   </div>
+
+    <div class="i2">
+        <a href="">
+    <img src="mouse.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a latest model branded mouse is for low cost.</p>
+    <p><b>₹810</b>&nbsp;<del>₹1,000</del> 19% off</p>
+    <p class="paa">₹740 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but6" onclick="btt6()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:12,name:'product 12',price: 810,image:'mouse.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+    <div class="i2">
+        <a href="">
+    <img src="spr.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded bluetooth speaker in a low cost.</p>
+    <p><b>₹1,500</b>&nbsp;<del>₹2,000</del> 25% off</p>
+    <p class="paa">₹1,400 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but7" onclick="btt7()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:13,name:'product 13',price: 1500,image:'spr.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+        <a href="">
+    <img src="vaccum.webp" alt="" class="i1"></a>
+   <div class="div"> <p class="par"> Pixel 10 models support Qi2 magnetic charging, for a secure.</p>
+    <p><b>₹3,999</b>&nbsp;<del>₹4,999</del> 20% off</p>
+    <p class="paa">₹3,500 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.6 ★</p>
+    <p class="fl1">(133)</p>
+     <div class="cla1">
+        <button id="but5" onclick="btt5()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    
+    </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:14,name:'product 14',price: 3999,image:'vaccum.webp'})">add to cart</button>
+    </div>
+   </div>
+    
+</div>
+    </main>
+
+</body>
+</html>

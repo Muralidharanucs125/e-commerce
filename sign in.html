@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mart.css">
+</head>
+
+<style>
+    body{
+    background-color: rgb(0, 123, 255);
+    }
+    
+input{
+    padding: 20px;
+}
+
+form{
+    width: 300px;
+    height: 500px;
+    background-color: white;
+    padding: 50px;
+    justify-content: space-evenly;
+    margin: 10% auto;
+    border-radius: 20px;
+}
+
+/* input{
+    width: 90%;
+} */
+
+h2{
+  text-align: center;
+}
+
+#email,#password{
+    width: 90%;
+}
+
+.cl1,.cl2{
+    font-size: 1.1rem;
+}
+
+button{
+    width: 100%;
+    padding: 8px;
+    color: white;
+    background-color: rgb(0, 123, 255);
+    border-color: transparent;
+}
+
+a{
+    color:  rgb(0, 123, 255);
+    text-decoration: none;
+}
+
+p{
+    text-align: center;
+}
+</style>
+
+<body>
+
+  <header class="class">
+    <nav>
+        <div class="Choice">
+            <a href="">Home Choice</a>
+        </div>
+        <div class="nav">
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" id="viewCartBtn">Cart (<span>0</span>)</a></li>
+            <li><a href="sign in.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+     <br>
+    <form action="">
+          <h2>Log in</h2>
+
+          <label for="email" class="cl1">E-Mail:</label>
+          <br>
+          <br>
+          <input type="email" id="email" placeholder="Enter email">
+          <br>
+            <br>
+            <label for="password" class="cl2">Password:</label>
+            <br>
+            <br>
+            <input type="password" id="password" placeholder="Enter password">
+            <br><br>
+            <input type="checkbox" id="show">
+            <label for="show">Show password</label>  
+            <br><br>
+            <br>
+            <button>SIGN IN</button> 
+
+            <br><br>
+            <p>Forgot <a href="">username / Password</a> ?</p>
+            <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+        </form>
+
+<script src="mart.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>

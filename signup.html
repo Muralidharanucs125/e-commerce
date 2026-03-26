@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="mart.css">
+     <style>
+        body{
+           background-color: rgb(0, 123, 255);
+        }
+
+form{
+    background-color: white;
+    width: 300px;
+    height: 600px;
+    margin: 10% auto;
+    border-radius: 2%;
+    padding: 5%;
+}
+
+h2{
+    text-align: center;
+   
+}
+
+#name,#email,#password,#pass,#phone{
+    width: 90%;
+    padding: 8px;
+}
+
+button{
+    padding: 8px;
+    color: white;
+    background-color: rgb(0, 123, 255);
+    width: 97%;
+    border-color: transparent;
+}
+     </style>
+</head>
+<body>
+
+ <header class="class">
+    <nav>
+        <div class="Choice">
+            <a href="">Home Choice</a>
+        </div>
+        <div class="nav">
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" id="viewCartBtn">Cart (<span>0</span>)</a></li>
+            <li><a href="sign in.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+
+    <form action="">
+
+          <h2>Sign up</h2>
+
+    <label for="name">Name:</label>
+    <br><br>
+     <input type="name" id="name" placeholder="Enter your name" required>
+<br><br>
+     <label for="email">E-Mail:</label>
+     <br><br>
+     <input type="email" id="email" placeholder="Enter your E-Mail" required>
+   <br><br>
+   <label for="password">Password:</label>
+   <br><br>
+   <input type="password" placeholder="Enter password" id="password" required>
+   <br><br>
+   <label for="pass">Confirm Password:</label>
+   <br><br>
+   <input type="password" placeholder="Enter confirm password" id="pass" required>
+   <br><br>
+   <label for="phone">Phone Number:</label>
+   <br><br>
+   <input type="number" placeholder="Enter phone number" id="phone" required>
+   <br><br><br>
+   <button>SIGN UP</button>
+    </form>
+
+<script src="mart.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mart.css">
+    <script src="mart.js"></script>
+</head>
+
+<style>
+
+ .add{
+        padding: 5px;
+        color: white;
+        background-color: rgb(51, 0, 255);
+        border-radius: 10px;
+        border-color: transparent;
+        transition: 1s;
+    }
+    .add:hover{
+        background-color: rgb(0, 94, 255);
+    }
+ .add1{
+        padding-left: 120px;
+    }
+    .elc{
+        text-align: center;
+        padding-top: -50px;
+    }
+
+</style>
+
+<body>
+    
+ <header class="class">
+    <nav>
+        <div class="Choice">
+            <a href="">Home Choice</a>
+        </div>
+        <div class="nav"> 
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" id="viewCartBtn"> Cart (<span>0</span>)</a></li>
+            <li><a href="sign in.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+    <br>
+    <main>
+<div class="elc">
+<h2>Toy products for kids</h2>
+</div>
+
+        <div class="main">
+    <div class="i2">
+        <a href="">
+    <img src="toy.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here the latest model robot is for low cost. in our shop.</p>
+    <p><b>₹800</b>&nbsp;<del>₹1,000</del> 20% off</p>
+    <p class="paa">₹700 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.0 ★</p>
+    <p class="fl1">(113)</p>
+    <div class="cla1">
+           
+            <button id="butd" onclick="btt()"><img src="her.png" alt="" class="img"></button>
+           
+        </div>
+   </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:15,name:'product 15',price: 800,image:'toy.jpg'})">add to cart</button>
+    </div>
+    </div>
+
+    
+    <div class="i2">
+        <a href="">
+    <img src="toy1.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">a beautiful model toys for kids with a low cost.</p>
+    <p><b>₹410</b>&nbsp;<del>₹500</del> 18% off</p>
+    <p class="paa">₹379 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr1">3.5 ★</p>
+    <p class="fl1">(94)</p>
+    <div class="cla1">
+        <button id="but1" onclick="btt1()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:16,name:'product 16',price: 410,image:'toy1.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+
+     <div class="i2">
+        <a href="">
+    <img src="toy3.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">a latest model branded robot's for a low cost with offer.</p>
+    <p><b>₹1,216</b>&nbsp;<del>₹1,600</del> 24% off</p>
+    <p class="paa">₹1,116 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.7 ★</p>
+    <p class="fl1">(124)</p>
+    <div class="cla1">
+        <button id="but2" onclick="btt2()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:17,name:'product 17',price: 1216,image:'toy3.jpg'})">add to cart</button>
+    </div>
+   </div>
+
+
+     <div class="i2">
+        <a href="">
+    <img src="toy4.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded smart watch is for low cost</p>
+    <p><b>₹486</b>&nbsp;<del>₹600</del> 19% off</p>
+    <p class="paa">₹450 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but3" onclick="btt3()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:18,name:'product 18',price: 486,image:'toy4.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+   <a href=""> <img src="toy5.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded toy gun is for low cost.</p>
+    <p><b>₹300</b>&nbsp;<del>₹400</del> 25% off</p>
+    <p class="paa">₹280 with 2 special offers</p>
+    
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.9 ★</p>
+    <p class="fl1">(102)</p>
+     <div class="cla1">
+        <button id="but4" onclick="btt4()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+      <div class="add1">
+    <button class="add" onclick="addToCart({id:19,name:'product 19',price: 300,image:'toy5.jpg'})">add to cart</button>
+    </div> 
+   </div>
+
+    <div class="i2">
+        <a href="">
+    <img src="toy6.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a latest model branded toy car is for low cost.</p>
+    <p><b>₹162</b>&nbsp;<del>₹200</del> 19% off</p>
+    <p class="paa">₹150 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but6" onclick="btt6()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:20,name:'product 20',price: 162,image:'toy6.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+    <div class="i2">
+        <a href="">
+    <img src="toy7.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">here a high level branded toy car in a low cost.</p>
+    <p><b>₹225</b>&nbsp;<del>₹300</del> 25% off</p>
+    <p class="paa">₹200 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but7" onclick="btt7()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:21,name:'product 21',price: 225,image:'toy7.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+        <a href="">
+    <img src="toy8.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par"> her a latest model speaking and singing toys is for low cost.</p>
+    <p><b>₹400</b>&nbsp;<del>₹500</del> 20% off</p>
+    <p class="paa">₹380 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.6 ★</p>
+    <p class="fl1">(133)</p>
+     <div class="cla1">
+        <button id="but5" onclick="btt5()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    
+    </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:22,name:'product 22',price: 400,image:'toy8.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+</div>
+    </main>
+
+    
+
+</body>
+</html>

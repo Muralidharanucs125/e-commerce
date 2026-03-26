@@ -1,0 +1,450 @@
+.Choice a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: 0.5s;
+}
+.nav a{
+     text-decoration: none;
+     color: aliceblue;
+     transition: 0.5s;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    flex-wrap: wrap;
+}
+nav ul li{
+    margin-left: 20px;
+}
+.class{
+background-image: linear-gradient( rgb(0, 123, 255),blue,rgb(0,123,255));
+    padding: 1rem 0;
+}
+nav a:hover{
+    color: orange;
+}
+.choice a:hover{
+color: rgb(255, 123, 0);
+}
+footer{
+    background-color: black;
+    color: white;
+    padding: 3px;
+    text-align: center;
+}
+.main5{
+    text-align: center;
+}
+.button{
+    padding: 10px;
+    font-weight: bold;
+    background-image: radial-gradient(blue,purple);
+   color: white;
+}
+.her{
+    /* background-color: rgb(40, 135, 166); */
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    background-image: linear-gradient(rgb(113, 113, 215),rgb(0, 139, 139));
+}
+.her a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+.her a:hover{
+    color: rgb(64, 8, 96);
+}
+.her input{
+   border-radius: 5px;
+   border-color: blueviolet;
+   transition: 0.5s;
+}
+.call{
+    height: 230px;
+    width: 230px;
+    border-radius: 230px;
+}
+.cul{
+    border-radius: 230px;
+    transition: 0.5s;
+    height: 230px;
+    width: 230px;
+}
+.cul:hover{
+    box-shadow: 0px 0px 20px 5px rgb(10, 70, 142);
+    transform: scale(1.1);
+}
+.div{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-left: 0px;
+}
+.dv{
+    text-align: center;
+}
+.footer{
+    background-image: linear-gradient(rgb(113, 113, 215),rgb(0, 139, 139));
+}
+
+  .diiv1{
+        height: 300px;
+        width: 400px;
+    }
+    .red{
+        color: grey;
+    }
+    .div2 s{
+        color: grey;
+    }
+    .div2 strong{
+        font-size: 1.5rem;
+    }
+    #but{
+        height: 50px;
+        width: 50px;
+        background-color: transparent;
+        box-shadow: 0px 0px 0px 10px white;
+        color: blue;
+        font-size: 1.5rem;
+        border-color: aliceblue;
+        text-decoration:none ;
+        border-radius: 60px;
+        border-color: white;
+    }
+    .img{
+        height: 25px;
+        width: 25px;
+    }
+    body{
+        background-color: white;
+        
+    }
+    .div{
+        background-color: white;
+    }
+    .div3{
+        background-color: white;
+        padding-left: 10px;
+        padding-top: 10px;
+        width: 413px;
+    }
+    .cla{
+        padding-left: 250px;
+        margin-top: -90px;
+    }
+    .img1{
+        height: 40px;
+        width: 40px;
+    }
+    .imm{
+        border-radius: 40px;
+        border-color: white;
+    }
+    .dvv{
+        padding-left: 330px;
+        margin-top: -100px;
+    }
+    .ds{
+        color: green;
+    }
+    .mm{
+        background-color: darkgreen;
+        color: white;
+        padding: 3px;
+        width: 38px;
+        border-radius: 50px;
+    }
+    .dp button{
+        /* border: 1px solid grey; */
+        width: 50px;
+        padding: 5px;
+        border-radius: 50px;
+        text-align: center;
+        color: black;
+        height: 30px;
+    }
+    .dp{
+        display: flex;
+        gap: 20px;
+        padding: 10px;
+    }
+    .rd{
+        background-color: white;
+        width: 425px;
+    }
+    .rd1{
+        padding-left: 15px;
+        padding-top: 5px;
+    }
+    .imm{
+        background-color: white;
+    }
+    .img1{
+        border-radius: 50px;
+    }
+    .px{
+        height: 30px;
+        width: 30px;
+        border-radius: 40px;
+        margin-bottom: -10px;
+    }
+    .clm{
+    
+        color: darkmagenta;
+        border-color: darkmagenta;
+        padding: 5px;
+        border-radius: 5px;
+    }
+    .cls4{
+        color: blue;
+        border-radius: 50px;
+        border-color: gray;
+    }
+   .clas1{
+     padding-top: 10px;
+  }
+  /*.clas2{
+    padding-left: 190px;
+    margin-top: -67px;
+  }
+  .clas3{
+    padding-left: 310px;
+    margin-top: -67px;
+  } */
+
+.clas{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+  .purple{
+       background-color: white;
+       padding: 5px;
+       width: 415px;
+  }
+  .small{
+    display: flex;
+
+  }
+  .small1{
+    padding-left: 10px;
+    padding-right: 140px;
+  }
+  
+  .purple strong{
+    padding-left: 10px;
+  }
+
+  .small small{
+    color: gray;
+  }
+
+ body{
+    justify-content: space-between;
+ } 
+ @media screen and (min-width: 800px){
+    
+ 
+ .clr{
+    margin-left: 435px;
+    margin-top: -582px;
+ }
+
+}
+
+@media screen and (min-width: 1020px){
+     main{
+        padding: 70px;
+        font-size: 1rem;
+     }
+     div{
+        font-size: 20px;
+     }
+     .dc{
+        display: flex;
+        justify-content: space-between;
+     }
+     .clm1{
+        margin-left: 320px;
+        padding-top: -90px;
+     }
+     .dcc{
+        display: flex;
+     }
+     .clas1{
+        padding-top: 20px;
+     }
+     .dvv{
+        margin-top: -112px;
+     }
+     .mm{
+        font-size: 16px;
+     }
+     .prr1{
+        font-size: 17px;
+     }
+     .prr{
+        font-size: 17px;
+     }
+     .clr{
+        margin-top: -650px;
+     }
+  
+} 
+
+ @media screen and (min-width: 700px){
+    main{
+        padding: 80px;
+    }
+} 
+
+    .i1{
+        height: 300px;
+        width: 300px;
+    }
+    .i2{
+        width: 300px;
+        background-color: white;
+        padding: 5px;
+    }
+
+    .par{
+        color: grey;
+    }
+
+    .i2 del{
+        color: grey;
+    }
+
+    .paa{
+        color: green;
+    }
+
+    .part{
+        color: rgb(87, 86, 86);
+    }
+
+    .prr{
+        color: white;
+        background-color: rgb(4, 78, 4);
+        width: 40px;
+        padding: 5px;
+        border-radius: 20px;
+    }
+
+    body{
+        background-color: rgb(195, 191, 191);
+        justify-content: space-between;
+    }
+
+    .div{
+        padding: 1px;
+        padding-left: 10px;
+    }
+
+    .fl{
+        display: flex;
+    }
+
+    .fl1{
+        padding: 5px;
+        color: rgb(95, 93, 93);
+    }
+
+    .main{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    } 
+
+    /* main{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    } */
+
+ .i2{
+   margin: 5px;
+ }
+
+ .prr1{
+     color: white;
+        background-color: orange;
+        width: 40px;
+        padding: 5px;
+        border-radius: 20px;
+ }
+
+.par{
+    text-align: left;
+}
+
+.fl{
+    padding-left: 25px;
+}
+
+#butd,#but1,#but2,#but3,#but4,#but5,#but6,#but7{
+        height: 60px;
+        width: 60px;
+        background-color: transparent;
+        font-size: 1.5rem;
+        border-color: white;
+        text-decoration:none ;
+        border-radius: 50px;
+    
+      
+    }
+
+    .img{
+        height: 25px;
+        width: 30px;
+    }
+
+    .cla,.cla1{
+        padding-left: 110px;
+    }
+
+    .qty-value{
+        width: 50px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: 600;
+        background-color: white;
+        border-left: 1px solid #ccc;
+        border-right: 1px solid #ccc;
+        padding: 6px 0;
+    }
+
+    .qty-input{
+        outline-style: groove;
+    }
+
+ .saro{
+    background-color: rgb(249, 7, 249);
+    border-color: transparent;
+    border-radius: 10px;
+    color: white;
+ }
+
+ .a{
+    text-decoration: none;
+    color: white;
+ }
+
+ .cart-item{
+    display: flex;
+    flex-wrap: wrap;
+ }

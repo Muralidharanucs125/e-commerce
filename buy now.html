@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* fieldset{
+        width: 400px;
+        height: 400px;
+        
+    } */
+    form{
+        text-align: center;
+        /* width: 450px; */
+        font-size: 1.8rem;
+        background-image: linear-gradient(red,blue);
+
+    }
+    body{
+        justify-content: space-between;
+    }
+    label{
+        color: rgb(227, 117, 223);
+    }
+    button{
+        padding: 5px;
+        background-color: rgb(41, 148, 148);
+        color: white;
+    }
+    @media screen and (max-width: 340px){
+        form{
+            font-size: 1rem;
+        }
+    }
+</style>
+<body>
+    <form action="" id="sign">
+        <fieldset>
+            <legend>Buy now form</legend>
+            <label for="Name">Name:</label>
+            <input type="Name" id="Name" required>
+            <br><br>
+            <label for="e-mail">E-Mail:</label>
+            <input type="email" id="e-mail" required>
+            <br><br>
+            <label for="phone">Phone:</label>
+            <input type="number" id="phone" required>
+            <br><br>
+            <label for="address">Address:</label>
+            <input type="address" id="address" required>
+            <br><br>
+            <hr>
+            <label for="payment" >Payment Type:</label>
+            <br>
+            <input type="checkbox">Cash on delivery
+            <input type="checkbox">Google pay
+<br>
+            <button type="reset">reset</button> <button type="submit" onclick="success()">submit</button>
+        </fieldset>
+    </form>
+
+<script>
+
+  
+
+const signup = document.getElementById('sign');
+ if(signup) {
+    signup.addEventListener('submmit',function(e){
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('e-mail').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const address = document.getElementById('address').value.trim();
+
+        if(!name || !email || !phone || !address){
+            showmessage('⚠️please fill all fields.')
+            return;
+        }
+        
+    })
+ }
+
+     function success(){
+        const cart=window.alert('congratulations your order has been placed.👏🎉')
+     }
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mart.css">
+   
+</head>
+<style>
+    .i1{
+        height: 300px;
+        width: 300px;
+    }
+    .i2{
+width: 300px;
+background-color: white;
+padding: 5px;
+
+    }
+    .par{
+        color: grey;
+    }
+    .i2 del{
+        color: grey;
+    }
+    .paa{
+        color: green;
+    }
+    .part{
+        color: rgb(87, 86, 86);
+    }
+    .prr{
+        color: white;
+        background-color: rgb(4, 78, 4);
+        width: 40px;
+        padding: 5px;
+        border-radius: 20px;
+    }
+    body{
+        background-color: rgb(195, 191, 191);
+        justify-content: space-between;
+    }
+    .div{
+        padding: 1px;
+        padding-left: 10px;
+    }
+    .fl{
+        display: flex;
+    }
+    .fl1{
+        padding: 5px;
+        color: rgb(95, 93, 93);
+    }
+    .main{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    } 
+    main{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+    }
+ .i2{
+   margin: 5px;
+ }
+ .prr1{
+     color: white;
+        background-color: orange;
+        width: 40px;
+        padding: 5px;
+        border-radius: 20px;
+ }
+
+.par{
+    text-align: left;
+}
+.fl{
+    padding-left: 25px;
+}
+#but,#but1,#but2,#but3,#but4,#but5{
+        height: 60px;
+        width: 60px;
+        background-color: transparent;
+        font-size: 1.5rem;
+        border-color: white;
+        text-decoration:none ;
+        border-radius: 50px;
+    
+      
+    }
+    .img{
+        height: 25px;
+        width: 30px;
+    }
+    .cla,.cla1{
+        padding-left: 110px;
+    }
+    .add{
+        padding: 5px;
+        color: white;
+        background-color: rgb(51, 0, 255);
+        border-radius: 10px;
+        border-color: transparent;
+        transition: 1s;
+    }
+    .add:hover{
+        background-color: rgb(0, 94, 255);
+    }
+    .add1{
+        padding-left: 120px;
+    }
+
+@media screen and (min-width: 800px){
+   
+    .div{
+        font-size: 18px;
+    }
+
+}
+   
+
+@media screen and (min-width: 1400px){
+  
+      .div{
+        font-size: 20px;
+    }
+}
+
+main{
+    justify-content: center;
+}
+
+@media screen and (min-width: 2000px){
+    
+    .div{
+        font-size: 30px;
+    }
+
+}
+
+
+</style>
+<body>
+
+     <header class="class">
+    <nav>
+        <div class="Choice">
+            <a href="">Home Choice</a>
+        </div>
+        <div class="nav"> 
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" id="viewCartBtn"> Cart (0)</a></li>
+            <li><a href="sign in.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+    <br>
+    <main>
+        <div class="main">
+    <div class="i2">
+        <a href="apple.html">
+    <img src="i1.webp" alt="" class="i1"></a>
+   <div class="div"> <p class="par">Apple i phone 15 Pro Max,iphone has more expensive mobile.</p>
+    <p><b>₹40,000</b>&nbsp;<del>₹50,000</del> 20% off</p>
+    <p class="paa">₹38,000 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.0 ★</p>
+    <p class="fl1">(113)</p>
+    <div class="cla1">
+           
+            <button id="butd" onclick="btt()"><img src="her.png" alt="" class="img"></button>
+           
+        </div>
+   </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:1,name:'product 1',price: 40000,image:'i1.webp'})">add to cart</button>
+    </div>
+    </div>
+
+    
+    <div class="i2">
+        <a href="vivo.html">
+    <img src="download.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">Vivo mobile 12 Pro,Vivo has more expensive mobile.</p>
+    <p><b>₹26,000</b>&nbsp;<del>₹30,000</del> 18% off</p>
+    <p class="paa">₹24,999 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr1">3.5 ★</p>
+    <p class="fl1">(94)</p>
+    <div class="cla1">
+        <button id="but1" onclick="btt1()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:2,name:'product 2',price: 26000,image:'download.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+
+     <div class="i2">
+        <a href="oppo.html">
+    <img src="oppo.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">Oppo New latest model more facilities are included.</p>
+    <p><b>₹15,000</b>&nbsp;<del>₹18,600</del> 24% off</p>
+    <p class="paa">₹13,999 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.7 ★</p>
+    <p class="fl1">(124)</p>
+    <div class="cla1">
+        <button id="but2" onclick="btt2()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:3,name:'product 3',price: 15000,image:'oppo.jpg'})">add to cart</button>
+    </div>
+   </div>
+
+
+     <div class="i2">
+        <a href="sam.html">
+    <img src="sam.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">Samsung New latest model more facilities are included.</p>
+    <p><b>₹26,999</b>&nbsp;<del>₹32,000</del> 19% off</p>
+    <p class="paa">₹25,499 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.5 ★</p>
+    <p class="fl1">(111)</p>
+     <div class="cla1">
+        <button id="but3" onclick="btt3()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+     <div class="add1">
+    <button class="add" onclick="addToCart({id:4,name:'product 5',price: 26999,image:'sam.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+
+    <div class="i2">
+   <a href="red.html"> <img src="red.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par">Redmi Note 15 pro max New more facilities are included.</p>
+    <p><b>₹22,000</b>&nbsp;<del>₹29,499</del> 25% off</p>
+    <p class="paa">₹20,999 with 2 special offers</p>
+    
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.9 ★</p>
+    <p class="fl1">(102)</p>
+     <div class="cla1">
+        <button id="but4" onclick="btt4()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    </div>
+      <div class="add1">
+    <button class="add" onclick="addToCart({id:5,name:'product 5',price: 22000,image:'red.jpg'})">add to cart</button>
+    </div> 
+   </div>
+
+    <div class="i2">
+        <a href="pixel.html">
+    <img src="pix.jpg" alt="" class="i1"></a>
+   <div class="div"> <p class="par"> Pixel 10 models support Qi2 magnetic charging, for a secure.</p>
+    <p><b>₹35,199</b>&nbsp;<del>₹39,999</del> 12% off</p>
+    <p class="paa">₹34,500 with 2 special offers</p>
+    <p class="part">Free delivery</p>
+   </div>
+    <div class="fl">
+    <p class="prr">4.6 ★</p>
+    <p class="fl1">(133)</p>
+     <div class="cla1">
+        <button id="but5" onclick="btt5()"><img src="her.png" alt="" class="img"></button>
+    </div>
+    
+    </div>
+    <div class="add1">
+    <button class="add" onclick="addToCart({id:6,name:'product 6',price: 35199,image:'pix.jpg'})">add to cart</button>
+    </div>
+   </div>
+    
+</div>
+    </main>
+   <!-- <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()">&times;</button>
+      <h3>Your Cart</h3>
+      
+      <div id="cartContents"></div>
+    </div>
+  </div> -->
+  
+<script src="mart.js"></script>
+
+</body>
+</html>
